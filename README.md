@@ -1,2 +1,1 @@
-# Pentest
 # random-wallpapers
